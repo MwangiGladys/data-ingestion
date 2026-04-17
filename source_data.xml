@@ -1,0 +1,4 @@
+<root>
+    <item><ID>1</ID><Product>Laptop</Product><Price>1000</Price></item>
+    <item><ID>2</ID><Product>Mouse</Product><Price>25</Price></item>
+</root>
